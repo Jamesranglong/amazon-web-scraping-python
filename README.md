@@ -1,4 +1,4 @@
-# 🛒 Amazon Web Scraping with Python
+#  Amazon Web Scraping with Python
 
 A portfolio project demonstrating web scraping techniques using Python, BeautifulSoup, and Pandas. This project scrapes product data from Amazon India across two scenarios — a single product page and a search results page.
 
@@ -44,7 +44,7 @@ Scrapes multiple products from an Amazon search results page for the query `oppo
 
 ---
 
-## 🛠️ Libraries Used
+##  Libraries Used
 
 | Library | Purpose |
 |---|---|
@@ -55,7 +55,7 @@ Scrapes multiple products from an Amazon search results page for the query `oppo
 
 ---
 
-## ⚙️ How to Run
+## How to Run
 
 1. Clone the repository:
 ```bash
@@ -76,7 +76,7 @@ jupyter notebook
 
 ---
 
-## 🔑 Key Concepts Covered
+## Key Concepts Covered
 
 - Sending HTTP requests with custom headers to mimic a real browser
 - Parsing HTML with BeautifulSoup using `find()` and `find_all()`
@@ -87,14 +87,14 @@ jupyter notebook
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project is built for **educational purposes only**. Scraping Amazon may violate their [Terms of Service](https://www.amazon.in/gp/help/customer/display.html?nodeId=201909000). Use responsibly and do not use scraped data for commercial purposes.
 
 ---
 
-## 👤 Author
+## Author
 
-**Your Name**  
+**James Halam**  
 Aspiring Data Analyst  
 [LinkedIn](https://linkedin.com/in/your-profile) • [GitHub](https://github.com/your-username)
